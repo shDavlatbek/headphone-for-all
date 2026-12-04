@@ -79,7 +79,7 @@ cpal = "0.18.2"
 
 # --- networking (hfa-core) ---
 tokio = { version = "1.53.1", features = ["rt-multi-thread", "net", "sync", "time", "macros", "io-util"] }
-mdns-sd = "0.21.4"
+mdns-sd = "0.22.0"
 if-addrs = "0.15.0"
 
 # --- OS specific ---
