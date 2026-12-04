@@ -84,7 +84,7 @@ if-addrs = "0.15.0"
 
 # --- OS specific ---
 # Windows: WASAPI loopback, process loopback (ActivateAudioInterfaceAsync), sessions, COM.
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "std",
     "Win32_Foundation",
     "Win32_Security",
